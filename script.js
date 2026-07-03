@@ -123,11 +123,11 @@ const DEFAULT = {
     copyright:'\u00a9 2026 Elsa Diaz Yamila. All rights reserved.'
   },
   images: {
-    portrait:'/static/images/Elsa_portfolio-2.png',
-    'project-01':'/static/images/project-01-cover.png',
-    'project-02':'/static/images/project-02-cover.png',
-    'project-03':'/static/images/project-03-cover.png',
-    'project-04':'/static/images/project-04-cover.png'
+    portrait:'images/Elsa_portfolio-2.png',
+    'project-01':'images/project-01-cover.png',
+    'project-02':'images/project-02-cover.png',
+    'project-03':'images/project-03-cover.png',
+    'project-04':'images/project-04-cover.png'
   }
 };
 
